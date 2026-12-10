@@ -61,6 +61,16 @@ const activeDecks = [
       "How AWS transaction evidence and Neo4j connected context work together to expose a fraud ring.",
   },
   {
+    file: "gds-vs-neptune-analytics.md",
+    source: "current/gds-vs-neptune-analytics.md",
+    group: "architecture",
+    tags: ["GDS", "Neptune", "Graph ML"],
+    title: "Neo4j GDS vs. Amazon Neptune Analytics",
+    output: "gds-vs-neptune-analytics.html",
+    description:
+      "Graph algorithms, node embeddings, and predictive ML compared category by category, with a fraud detection pipeline built on each platform.",
+  },
+  {
     file: "neocarta-slides-v2.md",
     source: "current/neocarta-slides-v2.md",
     group: "semantics",

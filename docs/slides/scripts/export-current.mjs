@@ -21,6 +21,7 @@ const decks = [
   "current/aws-main-services.md",
   "current/aws-neo4j-finance-overview.md",
   "current/fraud-data-architecture.md",
+  "current/gds-vs-neptune-analytics.md",
   "current/neocarta-slides.md",
   "current/neocarta-slides-v2.md",
   "current/neosemantics.md",

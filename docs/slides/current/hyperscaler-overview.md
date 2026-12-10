@@ -37,8 +37,9 @@ where the vendors differ, into the shifts that show up across all of them in
 2026, and ends with where Neo4j fits.
 
 Product names and status were checked against vendor pages on September 27,
-2026. Graph engine facts were checked on September 29, 2026. Names changed
-often in 2025 and 2026, so check again before reuse.
+2026. Graph engine facts were checked on September 29, 2026. AWS and
+Databricks claims were checked again on December 9, 2026, after AWS re:Invent.
+Names changed often in 2025 and 2026, so check again before reuse.
 
 Source material: cloud-integration/hyperscaler.md.
 -->
@@ -153,15 +154,19 @@ then where it all runs.
   Glue, Unity Catalog, and Snowflake, in Preview.
 - Agent platform: Gemini Enterprise Agent Platform replaced Vertex AI on
   April 22, 2026. Microsoft Foundry puts agents, models, and tools in one
-  Azure resource with one set of access controls.
+  Azure resource with one set of access controls. Databricks now deploys
+  agents to Agent Runtime on Databricks Apps. Agents deployed to Model
+  Serving moved to the Legacy docs on October 5, 2026.
 - Models: Microsoft Foundry lists more than 10,000 models. Google Model
-  Garden lists more than 200.
+  Garden lists more than 200. Amazon Ergo is an open-weight model on Amazon
+  Bedrock. It launched on December 1, 2026.
 - Chat: Microsoft 365 Copilot lives inside the Office apps most companies
   already use. Gemini Enterprise also connects to Microsoft 365. watsonx
   Orchestrate targets IT leaders more than end users.
 - Coding: Kiro, Antigravity, IBM Bob, and GitHub Copilot help developers build
-  any software. Genie Code works only inside Databricks. It reads Unity
-  Catalog tables, columns, and lineage before it writes code.
+  any software. Genie Code runs in the Databricks workspace and in a terminal
+  CLI. Both need a Databricks workspace. It reads Unity Catalog tables,
+  columns, and lineage before it writes code.
 - Where it runs: AWS, Google Cloud, and Microsoft run on their own cloud.
   Databricks is multi-cloud. IBM is the only vendor here with an on-premises
   lakehouse edition.
@@ -183,6 +188,11 @@ The last point is our inference from the vendor pages. Delta Lake 5.0 was
 presented at Data + AI Summit 2026. It adopts the Iceberg v4 metadata tree,
 so Delta and Iceberg clients will read and write one on-disk format. It has
 not shipped yet: the Databricks Iceberg docs still list Iceberg v1 to v3.
+Iceberg v4 itself is still a proposal.
+
+AWS is making DuckDB its standard SQL engine across its analytics services.
+Athena on DuckDB is in preview. AWS Glue Data Catalog now reads tables, ML
+models, and semantic views from Unity Catalog and Snowflake Horizon.
 
 OneLake translation limits: it writes Iceberg V2 only, handles Parquet only,
 and skips tables with 5,000 or more commits.
@@ -242,7 +252,7 @@ a community blog post.
 ## Every Vendor Is Building a Context Graph
 
 - **Problem:** Agents give wrong answers when they pick the wrong table or meaning.
-- **AWS:** AWS Context maps existing data into a knowledge graph for agents.
+- **AWS:** AWS Context builds a context graph from existing data for agents.
 - **Databricks:** Genie Ontology is a "living context graph" behind Genie One and Genie Code.
 - **Google Cloud:** Knowledge Catalog builds a "dynamic context graph" from all data.
 - **Microsoft:** Fabric IQ holds an ontology of entities, relationships, and rules.
@@ -250,13 +260,15 @@ a community blog post.
 
 <!--
 An example of a wrong meaning is the term "revenue." AWS, Databricks, Google
-Cloud, and Microsoft all describe their context layer as a graph. Only
-Microsoft documents the graph engine behind it: Graph in Fabric stores the
-Fabric IQ instance graph.
+Cloud, and Microsoft all describe their context layer as a graph. Microsoft
+and AWS document the graph engine behind it. Graph in Fabric stores the
+Fabric IQ instance graph. Amazon Neptune powers AWS Context search and
+traversal.
 
-- AWS Context is coming soon. Pieces available now: Glue Data Catalog
-  business context is in preview, and S3 annotations are GA.
-- Genie Ontology is in Public Preview and on by default since August 6, 2026.
+- AWS Context reached GA on December 1, 2026. Ontologies and learning from
+  agent feedback are in preview. Glue Data Catalog business context reached
+  GA on November 29, 2026. S3 annotations are GA.
+- Genie Ontology reached GA on November 9, 2026.
 - Knowledge Catalog is GA. Its Context API is in preview.
 - The Fabric IQ workload is GA. The ontology item is in preview. Work IQ and
   Foundry IQ round out Microsoft's context layer.
@@ -288,8 +300,9 @@ them.
   language.
 - Graph in Fabric stores the instance graph of the Fabric IQ ontology.
   Microsoft says the ontology "declares what connects and why."
-- AWS Context and the Amazon Quick knowledge graph name no graph store. The
-  open-source Context Ontology Accelerator uses Neptune.
+- Amazon Neptune powers AWS Context search and traversal. The AWS Quick
+  knowledge graph names no graph store. The open-source Context Ontology
+  Accelerator also uses Neptune.
 - GQL is ISO/IEC 39075:2024. Neptune supports neither GQL nor SQL/PGQ. Neo4j
   Cypher 25 supports most mandatory GQL features.
 
@@ -322,9 +335,12 @@ MCP entry points: AWS Context MCP tools, the Genie One MCP server, and the
 Foundry IQ MCP server.
 
 Apache Ossie was called Open Semantic Interchange until it entered the Apache
-Incubator. Snowflake founded it, and AWS and Databricks joined.
+Incubator. Snowflake, Salesforce, and dbt Labs launched it. AWS and
+Databricks joined later.
 
-The platform-bound point is our inference from the vendor pages.
+The platform-bound point is our inference from the vendor pages. AWS Context
+reads Databricks and Snowflake catalogs in preview, but the graph stays in
+AWS.
 -->
 
 ---
@@ -341,8 +357,11 @@ The platform-bound point is our inference from the vendor pages.
 
 <!--
 - AWS: AgentCore Identity, AgentCore Gateway, Policy in AgentCore, and AWS
-  Agent Registry are all GA.
-- Databricks: Unity Gateway reached GA on August 4, 2026.
+  Agent Registry are all GA. IAM agent identity entered preview on December
+  1, 2026. It gives each agent its own identity tied to an IAM role. The
+  Agent Registry fleet view reached GA the same day.
+- Databricks: Unity Gateway reached GA on August 4, 2026. Unity Catalog
+  policies now cover MCP services, agents, and skills, in Beta.
 - Google Cloud: Agent Identity, Agent Registry, and Agent Gateway are GA.
 - IBM: The watsonx Orchestrate Agentic Control Plane is in private preview.
 - Microsoft: Microsoft Agent 365 reached GA on May 1, 2026. Entra Agent ID
@@ -350,7 +369,8 @@ The platform-bound point is our inference from the vendor pages.
 
 Microsoft Agent 365 syncs registries with Amazon Bedrock and Google Cloud in
 public preview. watsonx Orchestrate discovers agents in Google's agent
-platform and Microsoft Foundry.
+platform and Microsoft Foundry. AWS Continuum lists agents on Azure and Google
+Cloud, in preview.
 -->
 
 ---
@@ -367,8 +387,9 @@ platform and Microsoft Foundry.
 <!--
 Memory examples: user preferences and past decisions. AgentCore Memory has
 been GA since October 2025. Databricks managed agent memory is in Beta and
-stores long-term memory in Lakebase. Google Memory Bank features reached GA
-in June and July 2026.
+stores long-term memory in Lakebase. Databricks memory pipelines distill
+facts from past sessions, also in Beta. Google Memory Bank features reached
+GA in June and July 2026.
 
 Databricks evaluates agents with MLflow 3. IBM monitors agents with
 watsonx.governance.
@@ -390,6 +411,9 @@ Postgres products: Databricks Lakebase, Amazon Aurora DSQL and Aurora
 PostgreSQL, AlloyDB for PostgreSQL, and Azure HorizonDB. IBM offers Db2 with
 DiskANN vector indexing and DataStax Astra DB.
 
+Aurora PostgreSQL now copies data into Iceberg tables on S3 Tables within
+minutes, in preview.
+
 IBM completed its purchase of Confluent on March 17, 2026. IBM pairs the
 Confluent Real-Time Context Engine with Context in watsonx.data.
 
@@ -401,16 +425,18 @@ The vector point is our inference from the vendor pages.
 ## App Builders and Custom Chips Round Out the Stack
 
 - **App builders:** Business users describe an app, and the platform builds it on company data.
-- **App builder status:** Apps in Amazon Quick is GA. The others are in Beta or preview.
+- **App builder status:** Apps in AWS Quick is GA. The others are in Beta or preview.
 - **Custom chips:** AWS, Google Cloud, Microsoft, and IBM build their own chips.
 - **NVIDIA too:** The same four also rent NVIDIA GPUs next to their own chips.
 
 <!--
-Apps in Amazon Quick reached GA on September 1, 2026. Genie App Builder is in
+Apps in AWS Quick reached GA on September 1, 2026. Amazon Quick is now
+called AWS Quick. Genie App Builder is in
 Beta. Google's Agent Studio app builder and Apps in Copilot Studio are in
 preview. IBM's closest product is IBM Bob, which targets developers.
 
-Chips: Trainium3, Inferentia2, and Graviton5 at AWS. Ironwood TPU and Axion at
+Chips: Trainium3, Inferentia2, and Graviton5 at AWS. Trainium3SR is in
+limited preview, and Trainium4 is due in 2027. Ironwood TPU and Axion at
 Google, with TPU 8t and 8i coming soon. Maia 200 and Cobalt 200 at Microsoft.
 Telum II and the Spyre Accelerator at IBM. Databricks runs on the hardware of
 its host clouds.
@@ -422,17 +448,18 @@ its host clouds.
 
 - **First wave:** Built-in agents handle incidents, failed pipelines, and cost spikes.
 - **Turned on, not built:** The customer turns the agent on instead of building one.
-- **Examples:** AWS DevOps Agent, Azure SRE Agent, Gemini Cloud Assist, Genie ZeroOps, and IBM Concert.
+- **Examples:** AWS Ops Agent, Azure SRE Agent, Gemini Cloud Assist, Genie ZeroOps, and IBM Concert.
 - **Needs a map:** Each agent needs a map of how services, code, and deployments connect.
 
-**AWS DevOps Agent** builds an application topology. **Genie ZeroOps** reads Unity Catalog lineage.
+**AWS Ops Agent** builds an application topology. **Genie ZeroOps** reads Unity Catalog lineage.
 
 <!--
-AWS DevOps Agent reached GA on March 31, 2026. It covers AWS, Azure, and
-on-premises systems, and reaches on-premises tools through MCP. Azure SRE
+AWS DevOps Agent reached GA on March 31, 2026. AWS renamed it AWS Ops Agent
+at re:Invent 2026. It covers AWS, Azure, and on-premises systems, and reaches
+on-premises tools through MCP. Azure SRE
 Agent reached GA in March 2026 and can restart, scale, or roll back within
-policy guardrails. Genie ZeroOps is in private preview and tests a fix in a
-sandbox before a human applies it.
+policy guardrails. Genie ZeroOps entered Beta on November 12, 2026. It tests
+a fix in a sandbox before a human applies it.
 
 Built-in agents will likely spread from operations to other routine tasks.
 That point is our inference from the vendor pages.
@@ -483,13 +510,17 @@ Cloud or Microsoft can carry those skills to Neo4j.
   2025. It brings Graph Data Science algorithms into Fabric, so it adds to
   Graph in Fabric on Microsoft accounts.
 - Neo4j Graph Analytics runs inside Snowflake as a Native App.
+- Neo4j Virtual Graph reached GA on November 16, 2026. Since November 23, it
+  is GA in Aura on AWS, Google Cloud, and Azure. It translates Cypher into SQL
+  and runs it on Snowflake, Databricks, BigQuery, and Iceberg tables in S3
+  Tables.
 - Neo4j Aura is listed on AWS Marketplace and Google Cloud Marketplace.
   AuraDB Professional is listed on Microsoft Marketplace.
 
 The graph stores entities and the relationships between them, so an agent can
 follow a chain of links in one query.
 
-The built-in agents point is our inference. AWS DevOps Agent builds an
+The built-in agents point is our inference. AWS Ops Agent builds an
 application topology, and Genie ZeroOps reads lineage. Both are maps of
 connected things, which is what a graph stores.
 -->

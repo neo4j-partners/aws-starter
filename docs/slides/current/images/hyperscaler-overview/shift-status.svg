@@ -42,13 +42,11 @@
   </defs>
   <rect class="canvas" width="1600" height="900"/>
   <text class="title" x="40" y="80">Where Each Shift Stands</text>
-  <text class="subtitle" x="40" y="118">Product and release status, checked September 27 to 29, 2026</text>
-  <rect x="880" y="96" width="26" height="26" rx="13" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
-  <text class="legend-text" x="916" y="115">GA</text>
-  <rect x="969.0" y="96" width="26" height="26" rx="13" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
-  <text class="legend-text" x="1005.0" y="115">Preview or Beta</text>
-  <rect x="1181.5" y="96" width="26" height="26" rx="13" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
-  <text class="legend-text" x="1217.5" y="115">Coming soon</text>
+  <text class="subtitle" x="40" y="118">Status checked September 27 to 29, 2026. AWS and Databricks rechecked December 9, 2026.</text>
+  <rect x="1054.5" y="96" width="26" height="26" rx="13" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text class="legend-text" x="1090.5" y="115">GA</text>
+  <rect x="1143.5" y="96" width="26" height="26" rx="13" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text class="legend-text" x="1179.5" y="115">Preview or Beta</text>
   <rect x="1356.0" y="96" width="26" height="26" rx="13" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
   <text class="legend-text" x="1392.0" y="115">Announced</text>
   <rect class="head" x="40" y="150" width="230" height="60" rx="12"/>
@@ -67,12 +65,12 @@
   <text class="label-text" text-anchor="start"><tspan x="64" y="271.0">Context layer</tspan></text>
   <rect class="cell" x="276" y="220" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="255.0">AWS Context</tspan></text>
-  <rect x="341.6" y="270" width="122.8" height="28" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
-  <text class="pill-text" x="403.0" y="289" text-anchor="middle" fill="#075985">Coming soon</text>
+  <rect x="381.2" y="270" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text class="pill-text" x="403.0" y="289" text-anchor="middle" fill="#166534">GA</text>
   <rect class="cell" x="536" y="220" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="255.0">Genie Ontology</tspan></text>
-  <rect x="588.4" y="270" width="149.2" height="28" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
-  <text class="pill-text" x="663.0" y="289" text-anchor="middle" fill="#92400e">Public Preview</text>
+  <rect x="641.2" y="270" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text class="pill-text" x="663.0" y="289" text-anchor="middle" fill="#166534">GA</text>
   <rect class="cell" x="796" y="220" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="923.0" y="255.0">Knowledge Catalog</tspan></text>
   <rect x="901.2" y="270" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
@@ -155,8 +153,8 @@
   <text class="pill-text" x="403.0" y="665" text-anchor="middle" fill="#166534">GA</text>
   <rect class="cell" x="536" y="596" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="631.0">Lakebase</tspan></text>
-  <rect x="579.6" y="646" width="166.8" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
-  <text class="pill-text" x="663.0" y="665" text-anchor="middle" fill="#166534">GA on AWS, Azure</text>
+  <rect x="641.2" y="646" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text class="pill-text" x="663.0" y="665" text-anchor="middle" fill="#166534">GA</text>
   <rect class="cell" x="796" y="596" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="923.0" y="631.0">AlloyDB</tspan></text>
   <rect x="901.2" y="646" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
@@ -172,7 +170,7 @@
   <rect class="label" x="40" y="690" width="230" height="88" rx="12"/>
   <text class="label-text" text-anchor="start"><tspan x="64" y="741.0">App builder</tspan></text>
   <rect class="cell" x="276" y="690" width="254" height="88" rx="12"/>
-  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="725.0">Apps in Amazon Quick</tspan></text>
+  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="725.0">Apps in AWS Quick</tspan></text>
   <rect x="381.2" y="740" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
   <text class="pill-text" x="403.0" y="759" text-anchor="middle" fill="#166534">GA</text>
   <rect class="cell" x="536" y="690" width="254" height="88" rx="12"/>
@@ -194,13 +192,13 @@
   <rect class="label" x="40" y="784" width="230" height="88" rx="12"/>
   <text class="label-text" text-anchor="start"><tspan x="64" y="835.0">Built-in ops agent</tspan></text>
   <rect class="cell" x="276" y="784" width="254" height="88" rx="12"/>
-  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="819.0">AWS DevOps Agent</tspan></text>
+  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="819.0">AWS Ops Agent</tspan></text>
   <rect x="381.2" y="834" width="43.6" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
   <text class="pill-text" x="403.0" y="853" text-anchor="middle" fill="#166534">GA</text>
   <rect class="cell" x="536" y="784" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="819.0">Genie ZeroOps</tspan></text>
-  <rect x="584.0" y="834" width="158.0" height="28" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
-  <text class="pill-text" x="663.0" y="853" text-anchor="middle" fill="#92400e">Private preview</text>
+  <rect x="632.4" y="834" width="61.2" height="28" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text class="pill-text" x="663.0" y="853" text-anchor="middle" fill="#92400e">Beta</text>
   <rect class="cell" x="796" y="784" width="254" height="88" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="923.0" y="819.0">Gemini Cloud Assist</tspan></text>
   <rect x="870.4" y="834" width="105.2" height="28" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>

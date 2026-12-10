@@ -84,7 +84,7 @@
   <rect class="cell" x="276" y="396" width="254" height="82" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="431.8">Amazon Bedrock,</tspan><tspan x="403.0" y="455.5">Bedrock AgentCore</tspan></text>
   <rect class="cell" x="536" y="396" width="254" height="82" rx="12"/>
-  <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="431.8">Agent Bricks,</tspan><tspan x="663.0" y="455.5">Model Serving</tspan></text>
+  <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="431.8">Agent Bricks,</tspan><tspan x="663.0" y="455.5">Agent Runtime</tspan></text>
   <rect class="cell" x="796" y="396" width="254" height="82" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="923.0" y="431.8">Gemini Enterprise</tspan><tspan x="923.0" y="455.5">Agent Platform</tspan></text>
   <rect class="cell" x="1056" y="396" width="254" height="82" rx="12"/>
@@ -94,7 +94,7 @@
   <rect class="label" x="40" y="484" width="230" height="82" rx="12"/>
   <text class="label-text" text-anchor="start"><tspan x="64" y="532.4">Own models</tspan></text>
   <rect class="cell" x="276" y="484" width="254" height="82" rx="12"/>
-  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="531.6">Amazon Nova</tspan></text>
+  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="519.8">Amazon Nova,</tspan><tspan x="403.0" y="543.5">Amazon Ergo</tspan></text>
   <rect class="cell" x="536" y="484" width="254" height="82" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="519.8">No frontier model</tspan><tspan x="663.0" y="543.5">of its own</tspan></text>
   <rect class="cell" x="796" y="484" width="254" height="82" rx="12"/>
@@ -106,7 +106,7 @@
   <rect class="label" x="40" y="572" width="230" height="82" rx="12"/>
   <text class="label-text" text-anchor="start"><tspan x="64" y="620.4">Chat front door</tspan></text>
   <rect class="cell" x="276" y="572" width="254" height="82" rx="12"/>
-  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="607.8">Amazon Quick in</tspan><tspan x="403.0" y="631.5">Chrome, Slack, Teams</tspan></text>
+  <text class="cell-text" text-anchor="middle"><tspan x="403.0" y="607.8">AWS Quick in</tspan><tspan x="403.0" y="631.5">Chrome, Slack, Teams</tspan></text>
   <rect class="cell" x="536" y="572" width="254" height="82" rx="12"/>
   <text class="cell-text" text-anchor="middle"><tspan x="663.0" y="607.8">Genie One over</tspan><tspan x="663.0" y="631.5">lakehouse data</tspan></text>
   <rect class="cell" x="796" y="572" width="254" height="82" rx="12"/>

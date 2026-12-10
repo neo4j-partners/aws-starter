@@ -121,18 +121,21 @@ Same layers, different defaults.
 
 ---
 
-## Four Questions Place Any Vendor on the Stack
+## Six Questions Reveal a Vendor's Defaults
 
-1. **Find the data:** Which table format and catalog hold the data?
-2. **Find the meaning:** Where do business definitions and relationships live?
-3. **Find the agents:** Which platform builds agents, and which models does it offer?
-4. **Find the people:** Which chat and coding tools do employees open every day?
+1. **Data:** Which catalog governs the tables, and which format stores them?
+2. **Meaning:** Where do business definitions and relationships live?
+3. **Agents:** Where are agents built, and which models can they use?
+4. **Control:** Who gives each agent an identity and checks its tool calls?
+5. **People:** Which chat and coding tools put agents in front of employees?
+6. **Footprint:** Where does it run: its own cloud, other clouds, or on premises?
 
 <!--
-Ask them in order. The next grid answers the data, agents, and people
-questions for each vendor. The meaning question is the context layer, which
-gets its own slides in the next section. Who governs the agents is the control
-plane, also in the next section.
+Ask them in order. They climb the stack from data to people. Footprint comes
+last because it spans every layer. The next grid answers the data, agents,
+people, and footprint questions for each vendor. The meaning question is the
+context layer, and the control question is the agent control plane. Both get
+their own slides in the next section.
 
 For the people question, the usual answers are Office, Slack, a browser, or an
 IDE.
@@ -143,8 +146,8 @@ IDE.
 ![bg contain](./images/hyperscaler-overview/vendor-differences.svg)
 
 <!--
-The rows follow the four questions: data first, then agents, then people,
-then where it all runs.
+The rows follow the order of the questions: data first, then agents, then
+people, then footprint.
 
 - Table format: AWS, Google Cloud, and IBM default to Apache Iceberg.
   Microsoft defaults to Delta Lake and translates the metadata for outside

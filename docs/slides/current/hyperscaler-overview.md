@@ -177,7 +177,7 @@ people, then footprint.
 
 ---
 
-## Table Format Matters Less, the Catalog Matters More
+## Iceberg Becomes the Standard, and the Catalog Decides Control
 
 - **Iceberg first:** AWS, Google Cloud, and IBM store data in Apache Iceberg by default.
 - **Delta first:** Microsoft stores data in Delta Lake and translates metadata for Iceberg readers.
@@ -196,6 +196,32 @@ Iceberg v4 itself is still a proposal.
 AWS is making DuckDB its standard SQL engine across its analytics services.
 Athena on DuckDB is in preview. AWS Glue Data Catalog now reads tables, ML
 models, and semantic views from Unity Catalog and Snowflake Horizon.
+
+At re:Invent 2026, AWS services started writing their own data to Iceberg
+tables on S3 Tables. AWS calls this "the broadest native Apache Iceberg
+support of any major cloud provider." Its own "universal" wording covers
+DuckDB, not Iceberg.
+
+- Glue Data Catalog stores all metadata and annotations in managed Iceberg
+  tables. DuckDB and Athena can query them. This is GA in 32 Regions.
+- System tables publish metadata from 20 AWS services as more than 100
+  read-only Iceberg tables in the customer's account. Athena, Redshift, or
+  any Iceberg engine can query them.
+- Aurora PostgreSQL copies tables into Iceberg on S3 Tables within minutes.
+  This is in preview.
+- The S3 Tables PutRows API streams rows straight into Iceberg tables.
+  Kinesis Data Streams delivers to Iceberg tables on S3 Tables.
+- Athena on DuckDB adds Iceberg v3 support. This is in preview.
+
+References:
+- https://aws.amazon.com/data/apache-iceberg/
+- https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries
+- https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/
+- https://aws.amazon.com/s3/features/tables/
+- https://aws.amazon.com/about-aws/whats-new/2026/08/kinesis/data-delivery-s3-tables
+- https://builder.aws.com/content/3MxF6Q3oUMigIelb03zsXYkaIxB/aws-reinvent-2026-data-and-ai-keynote-what-was-announced
 
 OneLake translation limits: it writes Iceberg V2 only, handles Parquet only,
 and skips tables with 5,000 or more commits.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="320" viewBox="0 0 540 320" role="img" aria-labelledby="title description">
+  <title id="title">Neo4j GDS runs inside the Neo4j deployment</title>
+  <desc id="description">Inside one Neo4j deployment, the database projects data into the GDS in-memory graph, and GDS writes results back to the database.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#0F766E"/>
+    </marker>
+    <style>
+      .sans { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
+      .box-title { font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .label { font-size: 17px; font-weight: 600; fill: #0F766E; }
+      .container-label { font-size: 17px; font-weight: 700; fill: #0F766E; }
+    </style>
+  </defs>
+  <g class="sans">
+    <rect x="10" y="10" width="520" height="300" rx="16" fill="#F0FDFA" stroke="#0F766E" stroke-width="2" stroke-dasharray="8 6"/>
+    <text class="container-label" x="30" y="40">Neo4j deployment</text>
+
+    <rect x="150" y="56" width="240" height="70" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text class="box-title" x="270" y="99" text-anchor="middle">Database</text>
+
+    <rect x="130" y="206" width="280" height="70" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+    <text class="box-title" x="270" y="249" text-anchor="middle">GDS in-memory graph</text>
+
+    <line x1="225" y1="128" x2="225" y2="202" stroke="#0F766E" stroke-width="3" marker-end="url(#arrow)"/>
+    <text class="label" x="212" y="172" text-anchor="end">project</text>
+
+    <line x1="315" y1="204" x2="315" y2="130" stroke="#0F766E" stroke-width="3" marker-end="url(#arrow)"/>
+    <text class="label" x="328" y="172">write</text>
+  </g>
+</svg>

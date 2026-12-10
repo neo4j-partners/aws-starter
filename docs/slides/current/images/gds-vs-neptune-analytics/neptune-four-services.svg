@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="310" viewBox="0 0 540 310" role="img" aria-labelledby="title description">
+  <title id="title">The fraud pipeline across four AWS services</title>
+  <desc id="description">Neptune Database sends data to Amazon S3 and, through a snapshot, to Neptune Analytics. Amazon S3 feeds Amazon SageMaker AI, which trains the model and hosts the endpoint.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#B45309"/>
+    </marker>
+    <style>
+      .sans { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
+      .box-title { font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .box-detail { font-size: 17px; fill: #475569; }
+      .label { font-size: 17px; font-weight: 600; fill: #B45309; }
+    </style>
+  </defs>
+  <g class="sans">
+    <rect x="20" y="20" width="220" height="64" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="130" y="59" text-anchor="middle">Neptune Database</text>
+
+    <rect x="300" y="20" width="220" height="64" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="410" y="59" text-anchor="middle">Amazon S3</text>
+
+    <rect x="20" y="206" width="220" height="84" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="130" y="255" text-anchor="middle">Neptune Analytics</text>
+
+    <rect x="300" y="206" width="220" height="84" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="410" y="242" text-anchor="middle">SageMaker AI</text>
+    <text class="box-detail" x="410" y="270" text-anchor="middle">train, endpoint</text>
+
+    <line x1="242" y1="52" x2="294" y2="52" stroke="#B45309" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <line x1="130" y1="86" x2="130" y2="200" stroke="#B45309" stroke-width="3" marker-end="url(#arrow)"/>
+    <text class="label" x="144" y="150">snapshot</text>
+
+    <line x1="410" y1="86" x2="410" y2="200" stroke="#B45309" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+</svg>

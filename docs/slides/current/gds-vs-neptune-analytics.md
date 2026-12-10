@@ -178,31 +178,14 @@ The Pregel API needs a deployed plugin, so it applies to self-managed Neo4j.
 
 ### Neo4j GDS
 
-```text
-+--- Neo4j deployment ---+
-|                        |
-|  Database              |
-|    |        ^          |
-| project   write        |
-|    v        |          |
-|  GDS in-memory graph   |
-+------------------------+
-```
+![w:540](./images/gds-vs-neptune-analytics/gds-runs-in-neo4j.svg)
 
 </div>
 <div>
 
 ### Neptune Analytics
 
-```text
-Neptune Database   Amazon S3
-      |                |
-   snapshot        bulk load
-      \               /
-       v             v
-    Neptune Analytics
-   separate graph engine
-```
+![w:540](./images/gds-vs-neptune-analytics/neptune-analytics-loads-a-copy.svg)
 
 </div>
 </div>
@@ -699,18 +682,7 @@ train a full pipeline.
 
 ## Step 5: Each Cycle Sees More of the Ring
 
-```text
-Analysts review the highest scores
-              |
-              v
-Confirmed cases become new labels
-              |
-              v
-Retrain with SIMILAR_TO and SAME_PERSON links
-              |
-              v
-Find rings the last cycle only partly saw
-```
+![w:1100](./images/gds-vs-neptune-analytics/fraud-ml-feedback-cycle.svg)
 
 <!--
 The next training run starts from a richer label set. It also starts from a
@@ -753,27 +725,14 @@ endpoint.
 
 ### Neo4j
 
-```text
-+--- Neo4j deployment ---+
-|  transaction graph     |
-|  algorithm features    |
-|  embeddings and model  |
-|  fraudScore            |
-+------------------------+
-```
+![w:540](./images/gds-vs-neptune-analytics/neo4j-one-deployment.svg)
 
 </div>
 <div>
 
 ### Neptune
 
-```text
-Neptune Database --> Amazon S3
-     |                   |
-  snapshot          SageMaker AI
-     v              train, endpoint
-Neptune Analytics
-```
+![w:540](./images/gds-vs-neptune-analytics/neptune-four-services.svg)
 
 </div>
 </div>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="310" viewBox="0 0 540 310" role="img" aria-labelledby="title description">
+  <title id="title">The fraud pipeline in one Neo4j deployment</title>
+  <desc id="description">One Neo4j deployment holds the transaction graph, the algorithm features, the embeddings and model, and the fraudScore property.</desc>
+  <defs>
+    <style>
+      .sans { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .row-text { font-size: 20px; font-weight: 600; fill: #0F172A; }
+      .row-code { font-size: 19px; font-weight: 600; fill: #0F766E; }
+      .container-label { font-size: 17px; font-weight: 700; fill: #0F766E; }
+    </style>
+  </defs>
+  <g class="sans">
+    <rect x="10" y="10" width="520" height="290" rx="16" fill="#F0FDFA" stroke="#0F766E" stroke-width="2" stroke-dasharray="8 6"/>
+    <text class="container-label" x="30" y="40">Neo4j deployment</text>
+
+    <rect x="40" y="56" width="460" height="48" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text class="row-text" x="270" y="87" text-anchor="middle">transaction graph</text>
+
+    <rect x="40" y="116" width="460" height="48" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text class="row-text" x="270" y="147" text-anchor="middle">algorithm features</text>
+
+    <rect x="40" y="176" width="460" height="48" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text class="row-text" x="270" y="207" text-anchor="middle">embeddings and model</text>
+
+    <rect x="40" y="236" width="460" height="48" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+    <text class="row-code mono" x="270" y="267" text-anchor="middle">fraudScore</text>
+  </g>
+</svg>

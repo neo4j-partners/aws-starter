@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="320" viewBox="0 0 540 320" role="img" aria-labelledby="title description">
+  <title id="title">Neptune Analytics loads a copy of the data</title>
+  <desc id="description">Neptune Analytics is a separate graph engine. It loads data from a Neptune Database snapshot or by bulk load from Amazon S3.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#B45309"/>
+    </marker>
+    <style>
+      .sans { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
+      .box-title { font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .box-detail { font-size: 17px; fill: #475569; }
+      .label { font-size: 17px; font-weight: 600; fill: #B45309; }
+    </style>
+  </defs>
+  <g class="sans">
+    <rect x="20" y="20" width="220" height="64" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="130" y="59" text-anchor="middle">Neptune Database</text>
+
+    <rect x="300" y="20" width="220" height="64" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="410" y="59" text-anchor="middle">Amazon S3</text>
+
+    <rect x="110" y="206" width="320" height="96" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <text class="box-title" x="270" y="246" text-anchor="middle">Neptune Analytics</text>
+    <text class="box-detail" x="270" y="274" text-anchor="middle">separate graph engine</text>
+
+    <line x1="140" y1="86" x2="222" y2="200" stroke="#B45309" stroke-width="3" marker-end="url(#arrow)"/>
+    <text class="label" x="168" y="150" text-anchor="end">snapshot</text>
+
+    <line x1="400" y1="86" x2="318" y2="200" stroke="#B45309" stroke-width="3" marker-end="url(#arrow)"/>
+    <text class="label" x="372" y="150">bulk load</text>
+  </g>
+</svg>

@@ -65,10 +65,10 @@ const activeDecks = [
     source: "current/gds-vs-neptune-analytics.md",
     group: "architecture",
     tags: ["GDS", "Neptune", "Graph ML"],
-    title: "Neo4j GDS vs. Amazon Neptune Analytics",
+    title: "Neo4j vs. Amazon Neptune",
     output: "gds-vs-neptune-analytics.html",
     description:
-      "Graph algorithms, node embeddings, and predictive ML compared category by category, with a fraud detection pipeline built on each platform.",
+      "Neo4j and Amazon Neptune compared on ecosystem and AI integration, architecture, pricing, security, and openCypher compatibility, then on graph algorithms, embeddings, and predictive ML, with a fraud detection pipeline built on each platform.",
   },
   {
     file: "neocarta-slides-v2.md",
